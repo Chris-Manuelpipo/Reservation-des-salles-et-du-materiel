@@ -10,6 +10,42 @@
     </div>
 </div>
 
+<div class="row g-3 mb-4">
+    <div class="col-md-4">
+        <div class="card h-100 fade-in">
+            <div class="card-body">
+                <div class="d-flex align-items-center gap-2 text-muted mb-2">
+                    <span class="material-symbols-rounded">event</span>
+                    Réservations du mois
+                </div>
+                <div class="display-6 fw-semibold">{{ $reservationsMois }}</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 fade-in">
+            <div class="card-body">
+                <div class="d-flex align-items-center gap-2 text-muted mb-2">
+                    <span class="material-symbols-rounded">meeting_room</span>
+                    Salles disponibles
+                </div>
+                <div class="display-6 fw-semibold">{{ $sallesDisponibles }}</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card h-100 fade-in">
+            <div class="card-body">
+                <div class="d-flex align-items-center gap-2 text-muted mb-2">
+                    <span class="material-symbols-rounded">apartment</span>
+                    Total des salles
+                </div>
+                <div class="display-6 fw-semibold">{{ $totalSalles }}</div>
+            </div>
+        </div>
+    </div>
+</div>
+
 <div class="row">
     @forelse($reservations as $res)
         <div class="col-md-6 col-lg-4 mb-4">
