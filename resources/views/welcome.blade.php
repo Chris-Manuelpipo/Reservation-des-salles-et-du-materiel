@@ -24,6 +24,12 @@
                             Se connecter
                         </a>
                     @endguest
+                    @auth
+                        <a href="{{ route('responsable.index') }}" class="btn btn-outline-secondary">
+                            <span class="material-symbols-rounded me-1">school</span>
+                            Espace formations
+                        </a>
+                    @endauth
                 </div>
             </div>
         </div>

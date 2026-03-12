@@ -263,14 +263,12 @@
                                 Mes réservations
                             </a>
                         </li>
-                        @if(Auth::user()->formationsResponsable->isNotEmpty())
-                            <li class="nav-item">
-                                <a class="nav-link" href="{{ route('responsable.index') }}">
-                                    <span class="material-symbols-rounded me-1">school</span>
-                                    Gestion formation
-                                </a>
-                            </li>
-                        @endif
+                        <li class="nav-item">
+                            <a class="nav-link" href="{{ route('responsable.index') }}">
+                                <span class="material-symbols-rounded me-1">school</span>
+                                Espace formations
+                            </a>
+                        </li>
                         <li class="nav-item">
                             <form method="POST" action="{{ route('logout') }}">
                                 @csrf
